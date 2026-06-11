@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "holderName": "Varun Malavan",
+    "bankName": "Kotak Mahindra",
+    "balance": 3010250
+  },
+  {
+    "id": 2,
+    "holderName": "Padmavathi M",
+    "bankName": "Scottish Bank",
+    "balance": 5490750
+  },
+  {
+    "id": 3,
+    "holderName": "Sakthi Kaavya M",
+    "bankName": "Jewish Bank",
+    "balance": 9999000
+  }
+]
